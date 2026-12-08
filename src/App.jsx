@@ -137,7 +137,7 @@ export default function App() {
     if (!form.address.trim()) e.address = "Alamat wajib diisi";
     if (!/^[0-9]{9,14}$/.test(form.phone)) e.phone = "Nomor telepon 9-14 digit angka";
     setErrors(e);
-    if (Object.keys(e).length) return;
+   if (Object.keys(e).length) return;
     const over = cartItems.find((i) => i.qty > i.stock);
     if (over) return notify(`Stok ${over.name} tidak mencukupi.`);
 
