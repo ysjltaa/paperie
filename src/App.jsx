@@ -115,7 +115,11 @@ export default function App() {
     const q = (cart[id] || 0) + d;
     if (q > p.stock) return notify(`Stok tidak mencukupi (sisa ${p.stock}).`);
     const next = { ...cart };
-    q <= 0 ? delete next[id] : (next[id] = q);
+    if (q <= 0) {
+      delete next[id];
+    } else {
+      next[id] = q;
+    }
     setCart(next);
   };
 
