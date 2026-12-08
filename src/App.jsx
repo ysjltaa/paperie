@@ -3,7 +3,7 @@ import "./App.css";
 
 const BASE = [
   { id: 1, name: "Pastel Daily Notebook", price: 35000, cat: "Notebook", theme: "Pastel", stock: 20, rating: 4.9, reviews: 28, tone: "pink", img: "/images/notebook.png", desc: "Notebook untuk mencatat ide, jadwal, dan cerita harian." },
-  { id: 2, name: "Sticker Pack", price: 18000, cat: "Stickers", theme: "Cute", stock: 50, rating: 4.8, reviews: 41, tone: "sage", img: "/images/sticker-pack.png", desc: "Sticker lucu untuk mempercantik halaman jurnalmu." },
+  { id: 2, name: "Sticker Pack", price: 18000, cat: "Stickers", theme: "Cute", stock: 50, rating: 4.8, reviews: 41, tone: "sage", img: "/images/stiker-pack.png", desc: "Sticker lucu untuk mempercantik halaman jurnalmu." },
   { id: 3, name: "Washi Tape Set", price: 22000, cat: "Washi tape", theme: "Vintage", stock: 3, rating: 4.7, reviews: 19, tone: "cream", img: "/images/washi-tape-set.png", desc: "Set washi tape motif vintage, isi 6 roll." },
   { id: 4, name: "Minimal Gel Pen", price: 15000, cat: "Pens & markers", theme: "Minimal", stock: 40, rating: 4.6, reviews: 12, tone: "sage", img: "/images/minimal-gel-pen.png", desc: "Pulpen gel 0.5mm, tinta halus tidak blobor." },
   { id: 5, name: "Journaling Kit", price: 48000, cat: "Journaling", theme: "Cute", stock: 15, rating: 4.9, reviews: 33, tone: "pink", img: "/images/journaling-kit.png", desc: "Kit lengkap: stiker, kertas dekor, dan stamp." },
