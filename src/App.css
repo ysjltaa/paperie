@@ -1,4 +1,10 @@
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap");
+
+html, body, #root { width: 100%; max-width: none; margin: 0; padding: 0; }
+body { display: block; place-items: unset; text-align: left; }
+#root { border: 0; text-align: left; display: block; min-height: 100vh; }
+
+
 :root{--pink:#F6D8E1;--cream:#FFF9F1;--sage:#D5E2CF;--rose:#D2849D;--brown:#674E44;--green:#5E8458;--line:#efe3dc}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -105,3 +111,29 @@ select,input:not([type=radio]),textarea{border:1px solid var(--line);border-radi
   .prow{flex-direction:column;align-items:stretch}.prow .btn{width:100%}
 }
 @media(max-width:380px){.perks{grid-template-columns:1fr}}
+
+@media(max-width:720px){
+  body{font-size:14px}
+  .topbar{font-size:12px}
+  .logo{font-size:20px}
+  h2{font-size:20px;margin:28px 0 12px}
+  .hero{padding:20px;border-radius:24px;gap:16px}
+  .hero h1{font-size:26px}
+  .hero-art{max-width:200px}
+  .hero .btn{flex:1;white-space:nowrap;padding:11px 10px;font-size:14px}
+  .perk{padding:10px;font-size:13px}
+  .perk span{font-size:20px}
+  .theme{font-size:15px;padding:24px 0}
+  .pbody{padding:10px}
+  .pbody h3{font-size:14px}
+  .btn.sm{font-size:12px;padding:7px 8px}
+}
+
+/* Desktop: konten lebih lebar + dekorasi latar */
+.container{max-width:1320px}
+body::before,body::after{content:"";position:fixed;border-radius:50%;z-index:-1;pointer-events:none}
+body::before{width:420px;height:420px;background:var(--pink);opacity:.45;top:-140px;right:-140px}
+body::after{width:360px;height:360px;background:var(--sage);opacity:.5;bottom:-140px;left:-140px}
+@media(min-width:721px){
+  .grid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+}
